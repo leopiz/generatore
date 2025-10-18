@@ -1,0 +1,11 @@
+import random
+caratteri = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+l = input("dimmi da quanti caratteri deve essere formare la password")
+
+password = ""
+
+for i in range(l):
+ password += random.choice(caratteri)
+
+ print("la tua password e:",password)
